@@ -2,6 +2,7 @@ const IMAGES = [
   '/ki8.png',
   '/smart_apply_ai_poster.png',
   '/telehealth.png',
+  '/fashion-bot-03.png',
 ];
 
 // Duplicate for seamless infinite loop

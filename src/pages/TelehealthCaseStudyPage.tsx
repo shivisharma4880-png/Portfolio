@@ -4,7 +4,6 @@ import FadeIn from '../components/FadeIn';
 import AnimatedText from '../components/AnimatedText';
 import ContactButton from '../components/ContactButton';
 import ContactModal from '../components/ContactModal';
-import LiveProjectButton from '../components/LiveProjectButton';
 import CaseStudyNav from '../components/case-study/CaseStudyNav';
 import CaseStudyHero from '../components/case-study/CaseStudyHero';
 import CaseStudySection from '../components/case-study/CaseStudySection';
@@ -308,7 +307,7 @@ export default function TelehealthCaseStudyPage() {
             ))}
           </div>
         </FadeIn>
-        <ul className="flex flex-col gap-4">
+        <ul className="flex flex-col gap-4 max-w-3xl mx-auto text-center">
           {IMPACT.outcomes.map((outcome, i) => (
             <FadeIn key={outcome} delay={0.2 + i * 0.08} y={20}>
               <li
@@ -334,7 +333,6 @@ export default function TelehealthCaseStudyPage() {
         <FadeIn delay={0.1} y={20}>
           <div className="flex flex-wrap gap-4 justify-center">
             <ContactButton onClick={() => setContactOpen(true)} />
-            <LiveProjectButton href={LIVE_URL} />
             <Link
               to="/#projects"
               className="rounded-full font-medium uppercase tracking-widest cursor-pointer

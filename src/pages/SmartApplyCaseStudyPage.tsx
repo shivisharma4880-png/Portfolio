@@ -335,7 +335,7 @@ export default function SmartApplyCaseStudyPage() {
             ))}
           </div>
         </FadeIn>
-        <ul className="flex flex-col gap-4">
+        <ul className="flex flex-col gap-4 max-w-3xl mx-auto text-center">
           {IMPACT.outcomes.map((outcome, i) => (
             <FadeIn key={outcome} delay={0.2 + i * 0.08} y={20}>
               <li

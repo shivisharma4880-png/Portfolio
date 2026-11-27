@@ -40,6 +40,7 @@ export interface CaseStudyHeroProps {
   roles: string[];
   images: { col1img1: string; col1img2: string; col2img: string };
   liveUrl?: string;
+  liveNote?: string;
 }
 
 export default function CaseStudyHero({
@@ -49,6 +50,7 @@ export default function CaseStudyHero({
   roles,
   images,
   liveUrl,
+  liveNote,
 }: CaseStudyHeroProps) {
   return (
     <section className="bg-[#0C0C0C] px-5 sm:px-8 md:px-10 pt-4 pb-16 sm:pb-20 md:pb-24">
@@ -88,18 +90,28 @@ export default function CaseStudyHero({
       </FadeIn>
 
       <FadeIn delay={0.2} y={20}>
-        <div className="flex flex-wrap gap-4 mb-10">
-          {liveUrl ? <LiveProjectButton href={liveUrl} /> : null}
-          <Link
-            to="/#projects"
-            className="rounded-full font-medium uppercase tracking-widest cursor-pointer
-              border-2 border-[#D7E2EA] text-[#D7E2EA]
-              px-8 py-3 sm:px-10 sm:py-3.5
-              text-sm sm:text-base
-              transition-all duration-300 hover:bg-[#D7E2EA]/10 inline-block no-underline"
-          >
-            Back to Projects
-          </Link>
+        <div className="mb-10">
+          <div className="flex flex-wrap gap-4">
+            {liveUrl ? <LiveProjectButton href={liveUrl} /> : null}
+            <Link
+              to="/#projects"
+              className="rounded-full font-medium uppercase tracking-widest cursor-pointer
+                border-2 border-[#D7E2EA] text-[#D7E2EA]
+                px-8 py-3 sm:px-10 sm:py-3.5
+                text-sm sm:text-base
+                transition-all duration-300 hover:bg-[#D7E2EA]/10 inline-block no-underline"
+            >
+              Back to Projects
+            </Link>
+          </div>
+          {liveNote ? (
+            <p
+              className="text-xs sm:text-sm text-[#D7E2EA] leading-snug mt-3 font-light"
+              style={{ opacity: 0.6 }}
+            >
+              {liveNote}
+            </p>
+          ) : null}
         </div>
       </FadeIn>
 

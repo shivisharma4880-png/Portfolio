@@ -59,8 +59,10 @@ export const PROJECTS: Project[] = [
   {
     num: '04',
     category: 'Personal',
-    name: "Shivi's Product Assistant Bot",
+    name: 'Product Recommendation Bot',
+    slug: 'recommendation-bot',
     tagline: 'Catalogue-only fashion assistant from occasion and budget to checkout',
+    caseStudyPath: '/projects/recommendation-bot',
     liveUrl: 'https://recommendation-chatbot-5q9f.onrender.com',
     githubUrl: 'https://github.com/shivisharma4880-png/recommendation-chatbot',
     liveNote: 'Hosted on a free server, so the first load may take up to a minute.',
@@ -73,3 +75,4 @@ export const PROJECTS: Project[] = [
 export const TELEHEALTH_PROJECT = PROJECTS.find((p) => p.slug === 'telehealth')!;
 export const SMART_APPLY_PROJECT = PROJECTS.find((p) => p.slug === 'smart-apply')!;
 export const KI8_PROJECT = PROJECTS.find((p) => p.slug === 'ki8-io')!;
+export const RECOMMENDATION_BOT_PROJECT = PROJECTS.find((p) => p.slug === 'recommendation-bot')!;
